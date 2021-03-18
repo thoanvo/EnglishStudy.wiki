@@ -1,0 +1,1 @@
+Trong lúc luyện thi TOEIC với dạng bài này các bạn cần nắm được một số signal words (từ tín hiệu) quan trọng để nhận biết thì một cách chính xác.Các bạn cần nắm chắc cấu tạo, chức năng của Thì hiện tại đơn và thì hiện tại tiếp diễn để làm nền tảng cho những phần tiếp theo đặc biệt lúc học thì trong TOEIC.
