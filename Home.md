@@ -1,0 +1,2 @@
+Welcome to the EnglishStudy wiki!
+Nhờ tính tiện lợi, Youtube.com đã trở thành website lưu trữ video phổ biến nhất và website chung được dùng nhiều thứ ba trên thế giới. Tuy vậy, chức năng của trang web bị giới hạn mỗi khi bạn muốn tải miễn phí video từ YouTube. Bạn chỉ có thể lưu một số ít video nếu sử dụng các phương thức thông thường.
